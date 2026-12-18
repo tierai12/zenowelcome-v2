@@ -1,0 +1,43 @@
+# ZenoBanBox configuration
+# Set a location in-game with /zenobanbox set.
+ban-box:
+  world: ""
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+# Voice event names must exist in the resource pack installed by players.
+# Example: zeno:ban_voice_1
+voices:
+  interval-seconds: 30
+  volume: 1.0
+  pitch: 1.0
+  1: "zeno:ban_voice_1"
+  2: "zeno:ban_voice_2"
+  3: "zeno:ban_voice_3"
+  4: "zeno:ban_voice_4"
+  5: "zeno:ban_voice_5"
+
+messages:
+  prefix: "<gradient:#7fdbff:#e0f7ff>[ZenoBanBox]</gradient> "
+  sent: "<red>You have been placed in the Ban Box.</red>"
+  released: "<green>You have been released from the Ban Box.</green>"
+  staff-ban: "<green>{player}</green> sent to Ban Box. Reason: <yellow>{reason}</yellow> | Duration: <yellow>{duration}</yellow>"
+  staff-unban: "<green>{player} has been released from the Ban Box.</green>"
+  ban-title: "<red>You are banned</red>"
+  ban-subtitle: "<gray>Reason: {reason}</gray>"
+  no-box: "<red>Ban Box location is not set. Use /zenobanbox set.</red>"
+  no-permission: "<red>You do not have permission.</red>"
+  usage-ban: "<red>Usage: /zenoban <player> <reason...> <time|permanent></red>"
+  usage-unban: "<red>Usage: /zenounban <player></red>"
+  unknown-player: "<red>Player not found.</red>"
+  not-banned: "<red>That player is not in the Ban Box.</red>"
+  invalid-time: "<red>Invalid time. Use 10m, 2h, 3d, 1w, or permanent.</red>"
+  box-set: "<green>Ban Box location saved.</green>"
+  box-delete: "<yellow>Ban Box location removed.</yellow>"
+  sound-set: "<green>Voice {number} set to {sound}.</green>"
+  sound-test: "<green>Played voice {number} if the sound exists in your resource pack.</green>"
+  reloaded: "<green>Configuration reloaded.</green>"
+  blocked: "<red>You cannot do that while in the Ban Box.</red>"

@@ -1,0 +1,27 @@
+{
+  "ban_voice_1": {
+    "sounds": [
+      "ban_voice_1"
+    ]
+  },
+  "ban_voice_2": {
+    "sounds": [
+      "ban_voice_2"
+    ]
+  },
+  "ban_voice_3": {
+    "sounds": [
+      "ban_voice_3"
+    ]
+  },
+  "ban_voice_4": {
+    "sounds": [
+      "ban_voice_4"
+    ]
+  },
+  "ban_voice_5": {
+    "sounds": [
+      "ban_voice_5"
+    ]
+  }
+}

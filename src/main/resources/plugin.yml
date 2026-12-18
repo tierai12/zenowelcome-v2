@@ -1,0 +1,26 @@
+name: ZenoBanBox
+version: 1.0.0
+main: id.zeno.banbox.ZenoBanBox
+api-version: '26.2'
+author: Zeno
+description: Separate ban-box punishment system with private voice sounds.
+commands:
+  zenoban:
+    description: Send a player to the Ban Box for a duration or permanently.
+    usage: /zenoban <player> <reason...> <time|permanent>
+    permission: zenobanbox.ban
+  zenounban:
+    description: Unban a player and release them from the Ban Box.
+    usage: /zenounban <player>
+    permission: zenobanbox.unban
+  zenobanbox:
+    description: Configure the Ban Box and private voice sounds.
+    usage: /zenobanbox <set|delete|sound|reload>
+    permission: zenobanbox.admin
+permissions:
+  zenobanbox.ban:
+    default: op
+  zenobanbox.unban:
+    default: op
+  zenobanbox.admin:
+    default: op
