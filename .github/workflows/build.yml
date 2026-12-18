@@ -20,13 +20,11 @@ jobs:
           distribution: temurin
           java-version: '25'
 
-      - name: Setup Gradle
+      - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build plugin
-        run: |
-          chmod +x gradlew
-          ./gradlew clean build
+        run: gradle clean build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
